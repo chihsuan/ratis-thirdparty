@@ -119,6 +119,7 @@ runs:
       with:
         path: ~/.m2/repository
         key: ${{ steps.cache-key.outputs.value }}
+        lookup-only: ${{ inputs.only-exact-hit }}
 
     - name: Exact hit?
       id: exact-hit
