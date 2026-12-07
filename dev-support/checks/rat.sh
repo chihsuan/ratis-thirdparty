@@ -35,3 +35,4 @@ if [[ -s "${REPORT_FILE}" ]]; then
    exit 1
 fi
 # timing run 0
+# timing run 0
